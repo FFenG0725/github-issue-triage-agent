@@ -1,0 +1,1 @@
+{"name":"github-issue-triage-agent","private":true,"workspaces":["api","web"],"scripts":{"dev":"concurrently -k -n api,web \"npm run dev -w api\" \"npm run dev -w web\"","build":"npm run build -w api && npm run build -w web"},"devDependencies":{"concurrently":"^9.2.0"}}
